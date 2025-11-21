@@ -1,0 +1,370 @@
+/* Inicio */
+.menu{
+    background-color: #5C110E;
+}
+
+.brand{
+    background-color: #5C110E;
+}
+
+body{
+    background-image: url('../img/IMAGEN\ FONDO.jpg');
+}
+.imagen{
+    width: 12%;
+}
+
+.imagen3{
+    width: 11.8%;
+}
+
+.imagen6{
+    width: 11.5%;
+}
+body{
+    background-color: brown;
+}
+
+h2{
+    color: blanchedalmond;
+    font-family: Tipoharrypotter;
+    letter-spacing: 4px;
+}
+
+@font-face {
+    font-family: Tipoharrypotter;
+    src: url('../tipografia/Tipoharrypotter.ttf')format('truetype');
+}
+
+h3{
+    color: blanchedalmond;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h4{
+    color: blanchedalmond;
+}
+a{
+    color: #ffffff;
+}
+
+.card{
+    padding-left: 20rem;
+    padding-right: 20rem;
+    padding-top: 5.5rem;
+    color: #ffffff;
+    text-align: justify;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.imagenjkr{
+    float: right;
+    width: 18%;
+    margin-left: 20px;
+}
+
+/* Menu */
+/* CONTENEDOR DEL NAV */
+.nav-principal {
+    display: flex;
+    align-items: center;
+    justify-content: center;    /* Centra logo + menú */
+    gap: 40px;
+    background-color: #5C110E;
+    padding: 12px 0;
+}
+
+/* LOGO HP */
+.logo-hp {
+    width: 85px;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.logo-hp:hover {
+    transform: scale(1.12);
+    filter: drop-shadow(0 0 10px rgba(255, 210, 80, 0.8));
+}
+
+/* MENÚ */
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+/* LINKS */
+.menu a {
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.menu a:hover,
+.menu a.activo {
+    background-color: rgba(255, 200, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Reparto */
+.reparto{
+    padding-left: 20rem;
+    padding-right: 20rem;
+    padding-top: 5.5rem;
+    color: #ffffff;
+    text-align: justify;
+}
+
+.imagenr{
+    width: 10%;
+}
+.grid-1{
+  display:flex;
+  grid-template-columns:repeat(3,1fr);
+  gap:var(--gap);
+  margin:clamp(1rem,2.5vw,1.5rem) 0;
+}
+
+.card h3{margin-top:0}
+.card p{color:var(--muted);margin:.25rem 0 .75rem}
+
+.grid-2{
+    display: flex;
+    grid-template-columns:repeat(2,1fr);
+    gap: var(--gap);
+    margin:clamp(1rem,2.5vw,1.5rem) 0;
+}
+
+.grid-3{
+    display: flex;
+    grid-template-columns:repeat(2,1fr);
+    gap: var(--gap);
+    margin:clamp(1rem,2.5vw,1.5rem) 0;
+}
+
+.grid-4{
+    display: flex;
+    grid-template-columns:repeat(2,1fr);
+    gap: var(--gap);
+    margin:clamp(1rem,2.5vw,1.5rem) 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.imagenr {
+    width: 150px;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.fondo-bordo {
+    background-color: #A51B1690; /* bordó suave */
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.fondo-amarillo {
+    background-color: #DCB31990; /* amarillo suave */
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.fondo-verde {
+    background-color: #1C315890; /* verde suave */
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.fondo-azul {
+    background-color: #1A3D1D90; /* azul suave */
+    padding: 25px;
+    border-radius: 12px;
+}
+
+/* Sobre */
+.card1{
+    padding-left: 20rem;
+    padding-right: 20rem;
+    padding-top: 5.5rem;
+    color: #ffffff;
+    text-align: justify;
+}
+
+.imagensobre{
+    width: 22%;
+}
+
+.imageness{
+    display: flex;
+    gap: 30px;
+    flex-flow: wrap;
+}
+
+.video-centro {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.video-centro video {
+    width: 600px;
+    max-width: 90%;
+    border-radius: 10px;
+}
+
+/* Produccion */
+.card3{
+    padding-left: 20rem;
+    padding-right: 20rem;
+    padding-top: 5.5rem;
+    color: #ffffff;
+    text-align: justify;
+}
+
+.imagenprod{
+    width: 24%;
+}
+
+.imagenesp{
+    gap: 40px;
+}
+
+/* Curiosidades */
+.card4{
+    padding-left: 20rem;
+    padding-right: 20rem;
+    padding-top: 5.5rem;
+    color: #ffffff;
+    text-align: justify;
+}
+
+/* CONTENEDOR AUTOMÁTICO PARA LAS IMÁGENES */
+.poster {
+    width: 180px;
+    height: 260px;
+    object-fit: cover;         /* Mantiene proporción sin deformar */
+    margin: 10px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* EFECTO ZOOM */
+.poster:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* CENTRAR TODO EL BLOQUE DE PELÍCULAS */
+.card img.poster {
+    display: inline-block;
+    text-align: center;
+}
+
+.card {
+    text-align: center;
+}
+
+/* Contacto */
+/* CENTRAR TODO EL FORMULARIO */
+.card6 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 3rem;
+}
+
+/* Caja del formulario */
+.formulario-contenedor {
+    width: 600px;
+    background: rgba(255, 245, 210, 0.05);
+    padding: 35px;
+    border-radius: 15px;
+    border: 2px solid rgba(255, 180, 0, 0.3);
+    backdrop-filter: blur(3px);
+}
+
+/* Etiquetas alineadas */
+.formulario-contenedor label {
+    color: #fff;
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    text-align: left;     
+}
+
+/* Inputs ocupan todo el ancho */
+.formulario-contenedor input,
+.formulario-contenedor textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.formulario-contenedor textarea {
+    height: 120px;
+}
+
+/* Botón */
+.formulario-contenedor button {
+    width: 100%;
+    background-color: #5C110E;
+    color: #fff;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.formulario-contenedor button:hover {
+    background-color: #7a1a15;
+}
+
+/* Error */
+.error{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: antiquewhite;
+    margin-top: 300px;
+    margin-left: 600px;
+}
+
+.errorvp{
+    font-family: Tipoharrypotter;
+    margin-left: 610px;
+}
+
+.tiposp{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Confirmacion */
+.confirmacion{
+    font-family: Tipoharrypotter;
+    margin-top: 300px;
+    margin-left: 400px;
+}

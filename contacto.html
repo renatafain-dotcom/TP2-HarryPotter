@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <nav aria-label="Principal" class="nav-principal">
+        
+        <h1 class="brand">
+            <a href="error.html">
+                <img src="img/LOGO.png" alt="Harry Potter Logo" class="logo-hp">
+            </a>
+        </h1>
+
+        <ul class="menu">
+            <li class="tiposp"><a class="activo" href="index.html">Inicio</a></li>
+            <li class="tiposp"><a href="sobre.html">Sobre</a></li>
+            <li class="tiposp"><a href="reparto.html">Reparto</a></li>
+            <li class="tiposp"><a href="produccion.html">Producción</a></li>
+            <li class="tiposp"><a href="curiosidades.html">Curiosidades</a></li>
+            <li class="tiposp"><a href="contacto.html">Contacto</a></li>
+       </ul>
+
+    </nav>
+    <article class="card6">
+
+        <h2>¡Completa el formulario y dejanos tu comentario!</h2>
+
+        <div class="formulario-contenedor">
+
+            <form class="formulario">
+                <label class="tiposp">Nombre:</label>
+                <input type="text" name="nombre" required>
+
+                <label class="tiposp">Apellido:</label>
+                <input type="text" name="apellido" required>
+
+                <label class="tiposp">Edad:</label>
+                <input type="number" name="edad" required min="1" max="100">
+
+                <label class="tiposp">Mail:</label>
+                <input type="email" name="email" placeholder="harrypotter@gmail.com" required>
+
+                <label class="tiposp">Comentario:</label>
+                <textarea name="comentario" required></textarea>
+
+                <button type="button" onclick="window.location.href='confirmacion.html'">Enviar</button>
+            </form>
+
+        </div>
+
+    </article>
+    <h2 class="redes-titulo">Nuestras redes</h2>
+
+    <section class="redes-contenedor">
+        <a href="https://www.harrypotter.com/" target="_blank">
+            <img class="imagen" src="img/LOGO.png" alt="Harry Potter Logo">
+     </a>
+    </section>
+</body>
+</html>
